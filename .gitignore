@@ -1,0 +1,109 @@
+# -------------------------
+# Fichiers de configuration sensibles
+# -------------------------
+.env
+.env.local
+.env.*.local
+config/*.local
+config/*.php.local
+php.ini
+user.ini
+*.key
+*.pem
+
+# -------------------------
+# Dépendances
+# -------------------------
+/vendor/
+/node_modules/
+
+# -------------------------
+# Fichiers uploadés (conserver un .gitkeep si besoin)
+# -------------------------
+uploads/
+public/uploads/
+!uploads/.gitkeep
+!logs/.gitkeep
+
+# -------------------------
+# Logs, cache, sessions
+# -------------------------
+/logs/
+/cache/
+/tmp/
+/sessions/
+/storage/
+
+# -------------------------
+# Builds / dist
+# -------------------------
+/dist/
+/build/
+/public/build/
+
+# -------------------------
+# IDEs, éditeurs
+# -------------------------
+/.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+*.iml
+
+# -------------------------
+# Fichiers système
+# -------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# -------------------------
+# Tests / Coverage / PHPUnit
+# -------------------------
+.phpunit.result.cache
+phpunit.xml
+phpunit.xml.dist
+/coverage/
+
+# -------------------------
+# Composer
+# -------------------------
+composer.phar
+# NOTE: Ne pas ignorer composer.lock pour une application — le conserver en repo est recommandé
+
+# -------------------------
+# Node / npm
+# -------------------------
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# -------------------------
+# Fichiers temporaires et backups
+# -------------------------
+*.tmp
+*.log
+*.cache
+*.bak
+*~
+.#*
+*.swp
+*.swo
+
+# -------------------------
+# Fichiers de base de données / dumps
+# -------------------------
+*.sql
+*.sql.gz
+*.sqlite
+*.sqlite3
+*.dump
+
+# -------------------------
+# Autres
+# -------------------------
+.env.*.bak
+
+# Fin
+

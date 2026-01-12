@@ -1,0 +1,28 @@
+# Configuration Apache pour le projet
+
+# Activer le moteur de réécriture
+RewriteEngine On
+
+# Base path (ajuster selon votre configuration)
+# RewriteBase /gestionCabinetAvocat/
+
+# Rediriger toutes les requêtes vers index.php (sauf les fichiers existants)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_URI} !^/(uploads|logs)/
+RewriteRule ^(.*)$ index.php [QSA,L]
+
+# Protéger les fichiers sensibles
+<FilesMatch "\.(sql|log|md)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# Désactiver l'affichage des répertoires
+Options -Indexes
+
+# Protection contre les injections
+<IfModule mod_php.c>
+    php_flag display_errors Off
+    php_flag log_errors On
+</IfModule>
